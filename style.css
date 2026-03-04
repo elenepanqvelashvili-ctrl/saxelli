@@ -1,0 +1,36 @@
+body{
+    margin: 0;
+    text-align: center;
+}
+.container{
+    padding: 50px 20px;
+}
+h1{
+    color: hsl(0, 0%, 59%);
+}
+input{
+    padding: 12px;
+    width: 250px;
+    border-radius: 25px;
+    border: 1px solid hsl(223, 87%, 63%);
+}
+.image img{
+    width: 500px;
+    margin-top: 40px;
+}
+button{
+    padding: 12px 25px; 
+    border-radius: 25px;
+    border: none;
+    background: hsl(223, 87%, 63%);
+    margin-left: 10px;
+    cursor: pointer;
+    color: hsl(223, 100%, 88%);
+}
+p{
+  
+    color: hsl(0, 0%, 59%);
+}
+h1 span{
+    color: black;
+}
